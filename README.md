@@ -1,41 +1,35 @@
-Privacy Policy for PDF Reader
+This Privacy Policy describes how Portuguese Bible (“the App”, “we”, “our”, or “us”) collects, uses, and protects your information.
 
-Last Updated: [Insert Date]
+1. Information We Do Not Collect
 
-This Privacy Policy explains how PDF Reader (“we”, “our”, or “us”) handles user information.
+We do not collect, store, or share any personally identifiable information (such as name, email, phone number, or address).
 
-1. Information We Collect
+We do not require you to create an account to use the app.
 
-No Personal Data Required: Our app does not require you to create an account or provide personal information.
+2. Information We May Collect Automatically
 
-Files Accessed: The app only accesses PDF files stored on your device for the purpose of viewing them.
+The App may collect non-personal data such as device type, operating system, and usage statistics for the purpose of improving app performance.
 
-No Uploading: Your PDF files are not uploaded to any server; they remain on your device.
+If the App displays ads (via Google AdMob or other providers), these third-party services may collect anonymous data to provide relevant advertisements.
 
-2. How We Use Information
+3. Use of Information
 
-We only use access permissions to let you open, view, and manage your PDF files within the app.
+Any information collected is only used to:
 
-No data is shared, collected, or stored externally.
+Improve the functionality and user experience of the App.
 
-3. Third-Party Services
+Show personalized or non-personalized ads (if applicable).
 
-Our app may use third-party services such as Google Play Services for basic functionality (e.g., app updates, crash reporting).
+4. Third-Party Services
 
-These services may collect information as described in their own privacy policies.
+The App may use third-party services (such as Google AdMob, Firebase, or Analytics). These services may collect information in accordance with their own privacy policies:
 
-4. Security
+Google Privacy Policy
 
-Since your documents remain on your device, we do not transmit them online.
+5. Data Security
 
-We recommend keeping your device secure with a password or lock screen.
+We take reasonable measures to protect your information. Since we do not collect sensitive personal data, no additional storage risks apply.
 
-5. Children’s Privacy
+6. Children’s Privacy
 
-Our app does not target children under 13.
-
-We do not knowingly collect any personal information from children.
-
-6. Changes to This Policy
-
-We may update this Privacy Policy from time to time. Any changes will be posted here with a new “Last Updated” date.
+The App is suitable for users of all ages. We do not knowingly collect personal information from children under 13.
